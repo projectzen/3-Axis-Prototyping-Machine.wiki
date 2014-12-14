@@ -1,5 +1,5 @@
 | Quantity | Item                               | Price   | Purchased By | Date of Purchase | Reimbursed   | Link                     |
-| -------- |:----------------------------------:|:-------:|:------------:|:----------------:|:------------:|:------------------------:|
+|:-------:|:----------------------------------:|:-------:|:------------:|:----------------:|:------------:|:------------------------:|
 | 1        | nema 17 stepper motor (3pk)        |  $34.95 | Eli          |                  | no           | http://goo.gl/9mA4a3     |
 | 1        | arduino mega case                  |   $3.95 | ELi          |                  | no           | http://goo.gl/hAZDKz     |
 | 1        | momentary switches (25pk)          |   $6.95 | Eli          |                  | no           | http://goo.gl/4v6GZm     | 

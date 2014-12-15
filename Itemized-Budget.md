@@ -37,4 +37,6 @@
 | 1        | Panel Mount DC Barrel (10pk)       |   $2.58 | Eli          |                  | no           | http://goo.gl/uq1rHL     |
 | 1        | Load Sensor (4pk)                  |   $7.49 | Eli          |                  | no           | http://goo.gl/AYM6rI     |
 | 1        | Micro HDMI to HDMI Adapter         |   $1.89 | Eli          |                  | no           | http://goo.gl/G2ghLd     |
-
+| 1        | Pico Hot End        |   $123.99 |           |                  | no           | http://goo.gl/wxqdXl     |
+| 1        | Assorted Circuit Boards (40pk)       |   $12.33 | Eli          |                  | no           | http://goo.gl/G2ghLd     |
+| 1        | Logitech C920 Webcam      |   $69.95 |          |                  | no           | http://goo.gl/NTJLke     |

@@ -41,3 +41,5 @@
 | 1        | Assorted Circuit Boards (40pk)       |   $12.33 | Eli          |                  | no           | http://goo.gl/G2ghLd     |
 | 1        | Logitech C920 Webcam      |   $69.95 |          |                  | no           | http://goo.gl/NTJLke     |
 | 1        | Adafruit 5" Touch Screen      |   $69.95 |          |                  | no           | http://goo.gl/m1PNps    |
+| 2        | High Torque Servos     |   $9.98 |          |                  | no           | http://goo.gl/OdFUWB    |
+| 1        | Triple Axis Accelerometer and Gyro      |   $39.95 |          |                  | no           | http://goo.gl/FXVp6E     |

@@ -43,3 +43,5 @@
 | 1        | Adafruit 5" Touch Screen      |   $69.95 |          |                  | no           | http://goo.gl/m1PNps    |
 | 2        | High Torque Servos     |   $9.98 |          |                  | no           | http://goo.gl/OdFUWB    |
 | 1        | Triple Axis Accelerometer and Gyro      |   $39.95 |          |                  | no           | http://goo.gl/FXVp6E     |
+| 2        | 660V 15A 2 Rows 20 Positions Clear Covered Screw Terminal Barrier Block | $10.18 | Joe | 2015-11-22 | no | http://goo.gl/CRjdRx |
+| 2        | 400V 10A 8 Postions Pre Insulated Terminal Barrier Strip Red 5 Pcs | $12.48 | Joe | 2015-11-22 | no | http://goo.gl/Ra1ljt |

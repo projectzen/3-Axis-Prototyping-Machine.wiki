@@ -37,9 +37,9 @@
 | 1 | Panel Mount DC Barrel (10pk) | $2.58 | Eli | | yes | http://goo.gl/uq1rHL |
 | 1 | Load Sensor (4pk) | $7.49 | Eli | | yes | http://goo.gl/AYM6rI |
 | 1 | Micro HDMI to HDMI Adapter | $1.89 | Eli | | yes | http://goo.gl/G2ghLd |
-| 1 | Pico Hot End | $123.99 | ? |  | no | http://goo.gl/wxqdXl |
+| 1 | Pico Hot End | $123.99 | Alex |  | yes | http://goo.gl/wxqdXl |
 | 1 | Assorted Circuit Boards (40pk) | $12.33 | Eli | | yes | http://goo.gl/G2ghLd |
-| 1 | Logitech C920 Webcam | $69.95 | ? | | no | http://goo.gl/NTJLke |
+| 1 | Logitech C920 Webcam | $69.95 | Alex | | yes | http://goo.gl/NTJLke |
 | 1 | Adafruit 5" Touch Screen | $69.95 | Ben | 1-15-15 | yes | http://goo.gl/m1PNps |
 | 1 | Triple Axis Accelerometer and Gyro | $19.95 | Ben | 1-15-15 | yes | http://goo.gl/7O961v |
 | 2 | Terminal Block | $10.18 | Joe | 11-22-14 | no | http://goo.gl/CRjdRx |

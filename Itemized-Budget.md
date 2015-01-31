@@ -1,4 +1,5 @@
 
+
 | Quantity | Item | Price | Purchased By | Date of Purchase | Reimbursed | Link |
 |:-------:|:----------------------------------:|:-------:|:------------:|:----------------:|:------------:|:------------------------:|
 | 1 | nema 17 stepper motor (3pk) | $34.95 | Eli | | yes | http://goo.gl/9mA4a3 |
@@ -47,3 +48,10 @@
 | 1 | Acrylic Sheets | $150.55 | Eli | 1-16-15 | yes | http://goo.gl/gbCspM |
 | 1 | Aluminum Plates | $385.32 | Eli | 1-16-15 | yes | http://goo.gl/b6YwTt |
 | 1 | Mini Pan-Tilt Kit | $18.95 | Ben | 1-15-15 | yes | http://goo.gl/6Xrp3u |
+| 1 | 40" Trapezoidal Lead Screw, 10 X 2, RH, Stainless Steel | $130.76 | William | 1-24-15 | yes | http://goo.gl/JbEi6F |
+| 2 | 25" Trapezoidal Lead Screw, 10 X 2, RH, Stainless Steel | $196.14  | William | 1-24-15 | yes | http://goo.gl/JbEi6F |
+| 1 | 27" Trapezoidal Lead Screw, 10 X 2, RH, Stainless Steel | $98.07 | William | 1-24-15 | yes | http://goo.gl/JbEi6F |
+| 4 | Flange, Steel | $132.20 | William | 1-24-15 | yes | http://goo.gl/dY5zlb
+| 4 | Trapezoidal Threaded Mount Nut, 10 X 2, RH, Bronze | $92.96 | William | 1-24-15 | yes | http://goo.gl/smxPhK |
+| 1 | Trapezoidal Sleeve Nut | $21.98 | William | 1-24-15 | yes | http://goo.gl/uVr4E6 |
+| 1 | Domain Name | $4 | William | 12-17-14 | yes | https://www.gandi.net/ | http://goo.gl/7GH539 |

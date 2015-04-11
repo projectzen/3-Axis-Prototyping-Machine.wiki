@@ -1,4 +1,4 @@
-
+**DO NOT UPDATE THIS! Instead put it here: https://github.com/projectzen/projectzen.xyz/blob/master/source/budget.haml and make a pull request**
 
 | Quantity | Item | Price | Purchased By | Date of Purchase | Reimbursed | Link |
 |:-------:|:----------------------------------:|:-------:|:------------:|:----------------:|:------------:|:------------------------:|
